@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+data/db.json
+data/uploads
+.env
+.env.local
+*.log
+.DS_Store

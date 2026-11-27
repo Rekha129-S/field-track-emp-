@@ -1,0 +1,440 @@
+{
+  "settings": {
+    "companyName": "FieldTrack",
+    "lateAfter": "09:45"
+  },
+  "departments": [
+    {
+      "id": "dept-field",
+      "name": "Field Operations"
+    },
+    {
+      "id": "dept-sales",
+      "name": "Sales"
+    },
+    {
+      "id": "dept-mgmt",
+      "name": "Management"
+    }
+  ],
+  "staff": [
+    {
+      "id": "00000000-0000-4000-8000-000000000010",
+      "role": "admin",
+      "email": "admin@fieldtrack.app",
+      "password": "admin1234",
+      "status": "active",
+      "fullName": "Anitha Rao",
+      "phone": "+91 98450 10001",
+      "department": "Management",
+      "designation": "Operations Manager",
+      "employeeCode": "FT-1001",
+      "city": "Bengaluru",
+      "managerId": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "role": "employee",
+      "email": "rekha@fieldtrack.app",
+      "password": "demo1234",
+      "status": "active",
+      "fullName": "Rekha Sharma",
+      "phone": "+91 98450 11220",
+      "department": "Field Operations",
+      "designation": "Field Executive",
+      "employeeCode": "FT-1042",
+      "city": "Bengaluru",
+      "managerId": "00000000-0000-4000-8000-000000000010"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "role": "employee",
+      "email": "arjun@fieldtrack.app",
+      "password": "demo1234",
+      "status": "active",
+      "fullName": "Arjun Patel",
+      "phone": "+91 98450 22011",
+      "department": "Field Operations",
+      "designation": "Field Executive",
+      "employeeCode": "FT-1108",
+      "city": "Bengaluru",
+      "managerId": "00000000-0000-4000-8000-000000000010"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "role": "employee",
+      "email": "meera@fieldtrack.app",
+      "password": "demo1234",
+      "status": "active",
+      "fullName": "Meera Nair",
+      "phone": "+91 98450 33022",
+      "department": "Sales",
+      "designation": "Field Executive",
+      "employeeCode": "FT-1184",
+      "city": "Bengaluru",
+      "managerId": "00000000-0000-4000-8000-000000000010"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "role": "employee",
+      "email": "imran@fieldtrack.app",
+      "password": "demo1234",
+      "status": "active",
+      "fullName": "Imran Khan",
+      "phone": "+91 98450 44033",
+      "department": "Field Operations",
+      "designation": "Field Executive",
+      "employeeCode": "FT-1210",
+      "city": "Bengaluru",
+      "managerId": "00000000-0000-4000-8000-000000000010"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "role": "employee",
+      "email": "divya@fieldtrack.app",
+      "password": "demo1234",
+      "status": "active",
+      "fullName": "Divya Rao",
+      "phone": "+91 98450 55044",
+      "department": "Sales",
+      "designation": "Field Executive",
+      "employeeCode": "FT-1266",
+      "city": "Bengaluru",
+      "managerId": "00000000-0000-4000-8000-000000000010"
+    },
+    {
+      "id": "15376eb6-750d-4d18-81c9-c6f8157b063e",
+      "role": "employee",
+      "password": "demo1234",
+      "employeeCode": "FT-1006",
+      "fullName": "Kiran Das",
+      "email": "kiran@fieldtrack.app",
+      "phone": "",
+      "department": "Field Operations",
+      "designation": "Field Executive",
+      "city": "Bengaluru",
+      "managerId": "00000000-0000-4000-8000-000000000010",
+      "status": "active"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "att-history-1",
+      "workDate": "2026-11-24",
+      "checkIn": "2026-11-24T03:32:00.000Z",
+      "checkOut": "2026-11-24T12:35:00.000Z",
+      "checkInLat": 12.9716,
+      "checkInLng": 77.5946,
+      "checkOutLat": 12.975,
+      "checkOutLng": 77.599,
+      "workMinutes": 543,
+      "userId": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "att-history-2",
+      "workDate": "2026-11-23",
+      "checkIn": "2026-11-23T03:33:00.000Z",
+      "checkOut": "2026-11-23T12:36:00.000Z",
+      "checkInLat": 12.9716,
+      "checkInLng": 77.5946,
+      "checkOutLat": 12.975,
+      "checkOutLng": 77.599,
+      "workMinutes": 543,
+      "userId": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "att-history-3",
+      "workDate": "2026-11-20",
+      "checkIn": "2026-11-20T03:34:00.000Z",
+      "checkOut": "2026-11-20T12:37:00.000Z",
+      "checkInLat": 12.9716,
+      "checkInLng": 77.5946,
+      "checkOutLat": 12.975,
+      "checkOutLng": 77.599,
+      "workMinutes": 543,
+      "userId": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "att-history-4",
+      "workDate": "2026-11-19",
+      "checkIn": "2026-11-19T03:35:00.000Z",
+      "checkOut": "2026-11-19T12:38:00.000Z",
+      "checkInLat": 12.9716,
+      "checkInLng": 77.5946,
+      "checkOutLat": 12.975,
+      "checkOutLng": 77.599,
+      "workMinutes": 543,
+      "userId": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "att-history-5",
+      "workDate": "2026-11-18",
+      "checkIn": "2026-11-18T03:36:00.000Z",
+      "checkOut": "2026-11-18T12:39:00.000Z",
+      "checkInLat": 12.9716,
+      "checkInLng": 77.5946,
+      "checkOutLat": 12.975,
+      "checkOutLng": 77.599,
+      "workMinutes": 543,
+      "userId": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "att-history-6",
+      "workDate": "2026-11-17",
+      "checkIn": "2026-11-17T03:37:00.000Z",
+      "checkOut": "2026-11-17T12:40:00.000Z",
+      "checkInLat": 12.9716,
+      "checkInLng": 77.5946,
+      "checkOutLat": 12.975,
+      "checkOutLng": 77.599,
+      "workMinutes": 543,
+      "userId": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "att-arjun-today",
+      "userId": "00000000-0000-4000-8000-000000000002",
+      "workDate": "2026-11-25",
+      "checkIn": "2026-11-25T03:42:00.000Z",
+      "checkOut": null,
+      "checkInLat": 12.9352,
+      "checkInLng": 77.6245,
+      "checkOutLat": null,
+      "checkOutLng": null,
+      "workMinutes": null
+    },
+    {
+      "id": "att-meera-today",
+      "userId": "00000000-0000-4000-8000-000000000003",
+      "workDate": "2026-11-25",
+      "checkIn": "2026-11-25T04:38:00.000Z",
+      "checkOut": null,
+      "checkInLat": 12.9784,
+      "checkInLng": 77.6408,
+      "checkOutLat": null,
+      "checkOutLng": null,
+      "workMinutes": null
+    },
+    {
+      "id": "att-divya-today",
+      "userId": "00000000-0000-4000-8000-000000000005",
+      "workDate": "2026-11-25",
+      "checkIn": "2026-11-25T03:30:00.000Z",
+      "checkOut": "2026-11-25T12:10:00.000Z",
+      "checkInLat": 12.9698,
+      "checkInLng": 77.7499,
+      "checkOutLat": 12.9698,
+      "checkOutLng": 77.75,
+      "workMinutes": 520
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc-seed",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "label": "You are here",
+      "address": "Bengaluru, Karnataka, India",
+      "sharedAt": "2026-11-25T03:45:00.000Z",
+      "userId": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "loc-arjun",
+      "userId": "00000000-0000-4000-8000-000000000002",
+      "lat": 12.9352,
+      "lng": 77.6245,
+      "label": "Live",
+      "address": "Koramangala, Bengaluru",
+      "sharedAt": "2026-11-25T12:33:01.741Z"
+    },
+    {
+      "id": "loc-meera",
+      "userId": "00000000-0000-4000-8000-000000000003",
+      "lat": 12.9784,
+      "lng": 77.6408,
+      "label": "Live",
+      "address": "Indiranagar, Bengaluru",
+      "sharedAt": "2026-11-25T12:33:01.741Z"
+    },
+    {
+      "id": "loc-imran",
+      "userId": "00000000-0000-4000-8000-000000000004",
+      "lat": 12.9165,
+      "lng": 77.6101,
+      "label": "Last seen",
+      "address": "Jayanagar, Bengaluru",
+      "sharedAt": "2026-11-24T10:33:01.741Z"
+    },
+    {
+      "id": "loc-divya",
+      "userId": "00000000-0000-4000-8000-000000000005",
+      "lat": 12.9698,
+      "lng": 77.7499,
+      "label": "Checked out",
+      "address": "Whitefield, Bengaluru",
+      "sharedAt": "2026-11-25T12:10:00.000Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "55cf1ff6-8bf7-48cc-b52f-11c9c9d95faf",
+      "userId": "00000000-0000-4000-8000-000000000001",
+      "title": "Collect site photos at Whitefield",
+      "priority": "high",
+      "status": "pending",
+      "dueDate": "2026-11-25",
+      "notes": "",
+      "createdAt": "2026-11-25T12:34:18.081Z"
+    },
+    {
+      "id": "task-visit-a",
+      "title": "Visit Customer A",
+      "priority": "high",
+      "status": "pending",
+      "dueDate": "2026-11-25",
+      "notes": "Meet the store manager and confirm the installation slot.",
+      "createdAt": "2026-11-25T11:33:01.741Z",
+      "userId": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "task-report",
+      "title": "Update Report",
+      "priority": "medium",
+      "status": "pending",
+      "dueDate": "2026-11-25",
+      "notes": "Add photos and the customer sign-off to yesterday's visit.",
+      "createdAt": "2026-11-25T10:33:01.741Z",
+      "userId": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "task-meeting",
+      "title": "Team Meeting",
+      "priority": "low",
+      "status": "pending",
+      "dueDate": "2026-11-25",
+      "notes": "Evening sync with the field team at 5:30 PM.",
+      "createdAt": "2026-11-25T09:33:01.741Z",
+      "userId": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "task-photos",
+      "title": "Collect site photos",
+      "priority": "medium",
+      "status": "completed",
+      "dueDate": "2026-11-24",
+      "notes": "Uploaded to the shared folder.",
+      "createdAt": "2026-11-24T12:33:01.741Z",
+      "userId": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "task-arjun-1",
+      "userId": "00000000-0000-4000-8000-000000000002",
+      "title": "Install router at Koramangala",
+      "priority": "high",
+      "status": "in_progress",
+      "dueDate": "2026-11-25",
+      "notes": "Customer expects the line live before 4 PM.",
+      "createdAt": "2026-11-25T07:33:01.741Z"
+    },
+    {
+      "id": "task-meera-1",
+      "userId": "00000000-0000-4000-8000-000000000003",
+      "title": "Collect signed quotation",
+      "priority": "medium",
+      "status": "pending",
+      "dueDate": "2026-11-25",
+      "notes": "Indiranagar retail counter.",
+      "createdAt": "2026-11-25T08:33:01.741Z"
+    },
+    {
+      "id": "task-divya-1",
+      "userId": "00000000-0000-4000-8000-000000000005",
+      "title": "Whitefield handover",
+      "priority": "low",
+      "status": "completed",
+      "dueDate": "2026-11-25",
+      "notes": "Photos uploaded.",
+      "createdAt": "2026-11-25T04:33:01.741Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "report-seed",
+      "title": "Koramangala site visit",
+      "summary": "Completed the equipment check, collected the customer signature, and flagged a loose network cable for replacement.",
+      "createdAt": "2026-11-24T12:33:01.741Z",
+      "userId": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "leaves": [
+    {
+      "id": "leave-pending",
+      "type": "Annual",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-04",
+      "reason": "Family function out of town.",
+      "status": "pending",
+      "createdAt": "2026-11-23T12:33:01.741Z",
+      "userId": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "leave-approved",
+      "type": "Sick",
+      "startDate": "2026-11-05",
+      "endDate": "2026-11-06",
+      "reason": "Fever and rest advised by the clinic.",
+      "status": "approved",
+      "createdAt": "2026-11-05T12:33:01.741Z",
+      "userId": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "4ad4b59f-a0ed-45e3-b212-ffb2ef5f06e1",
+      "userId": "00000000-0000-4000-8000-000000000001",
+      "title": "New task assigned",
+      "body": "Collect site photos at Whitefield",
+      "read": false,
+      "createdAt": "2026-11-25T12:34:18.081Z"
+    },
+    {
+      "id": "2c6f6bd3-9081-4b63-8382-fdd09cd60eea",
+      "userId": "15376eb6-750d-4d18-81c9-c6f8157b063e",
+      "title": "Welcome to FieldTrack",
+      "body": "Your employee portal is ready. Sign in and check in when your shift starts.",
+      "read": false,
+      "createdAt": "2026-11-25T12:33:46.537Z"
+    },
+    {
+      "id": "note-task",
+      "title": "New high-priority task",
+      "body": "Visit Customer A was assigned to you for today.",
+      "read": false,
+      "createdAt": "2026-11-25T11:43:01.741Z",
+      "userId": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "note-leave",
+      "title": "Leave request received",
+      "body": "Your annual leave request is pending manager review.",
+      "read": false,
+      "createdAt": "2026-11-25T10:33:01.741Z",
+      "userId": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "note-checkin",
+      "title": "Ready for today",
+      "body": "Check in when your shift starts. Location permission is required.",
+      "read": true,
+      "createdAt": "2026-11-25T03:45:00.000Z",
+      "userId": "00000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "note-admin-late",
+      "userId": "00000000-0000-4000-8000-000000000010",
+      "title": "Late check-in",
+      "body": "Meera Nair checked in after 09:45.",
+      "read": false,
+      "createdAt": "2026-11-25T12:33:01.741Z"
+    }
+  ]
+}
